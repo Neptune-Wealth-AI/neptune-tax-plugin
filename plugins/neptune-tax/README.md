@@ -25,3 +25,7 @@ This plugin pairs Neptune's remote Model Context Protocol (MCP) server with five
 ## Data & Privacy
 
 This plugin sends only the tax parameters, statutory queries, anonymized fact patterns, and citation text you ask Claude to evaluate to Neptune's remote MCP server at `https://tax.neptunewealth.ai/mcp` over HTTPS using your OAuth 2.1 session. All 49 MCP tools are strictly read-only and zero-PII: do not include client names, Social Security Numbers, Employer Identification Numbers, street addresses, or account numbers in prompts. The plugin does not run local executables, does not read local files unless you ask Claude to inspect a draft document, and stores no data locally.
+
+## License
+
+Copyright © 2026 Neptune Technologies, Inc. (Neptune Wealth). All rights reserved. This plugin and its skills, commands, and documentation are proprietary and licensed solely for use with an active, authorized Neptune Tax Intelligence account under the [Neptune Wealth Terms of Service](https://www.neptunewealth.ai/terms). Copying, modification, redistribution, or reuse with other services is prohibited without prior written consent. See [LICENSE](./LICENSE).

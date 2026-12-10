@@ -1,21 +1,45 @@
-MIT License
+Neptune Tax Intelligence Claude Plugin — Proprietary License
 
-Copyright (c) 2026 Neptune Wealth
+Copyright (c) 2026 Neptune Technologies, Inc. (doing business as Neptune Wealth).
+All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Ownership
+All files in this repository — including plugin manifests, skills, slash commands,
+prompt templates, workflow instructions, reference catalogs, icons, trademarks,
+and documentation (collectively, the "Plugin") — are the exclusive intellectual
+property of Neptune Technologies, Inc. ("Neptune") and are protected by United
+States and international copyright and intellectual property laws.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Limited End-User License
+Subject to your compliance with this License and the Neptune Wealth Terms of
+Service (https://www.neptunewealth.ai/terms), Neptune grants you a limited,
+non-exclusive, non-transferable, non-sublicensable, revocable license to install
+and use the unmodified Plugin solely to access and interact with Neptune Tax
+Intelligence (https://tax.neptunewealth.ai/mcp) through an active, authorized
+Neptune Wealth account, seat subscription, or pay-as-you-go credit balance.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Directory Distribution Permission
+Anthropic, PBC is granted a limited, non-exclusive license solely to fetch,
+validate, scan, host, and distribute the unmodified Plugin to end users through
+the Claude Directory and Claude Marketplace in accordance with the Anthropic
+Software Directory Terms.
+
+4. Restrictions
+Except as expressly permitted in Sections 2 and 3 above, you may NOT, directly
+or indirectly:
+  (a) copy, reproduce, republish, upload, post, or redistribute the Plugin or
+      any portion of its skills, commands, prompts, workflows, or assets;
+  (b) modify, adapt, translate, or create derivative works based on the Plugin;
+  (c) sell, resell, rent, lease, sublicense, or commercially exploit the Plugin;
+  (d) extract, repurpose, or reuse any skills, prompt instructions, or command
+      templates for use with any competing product, AI agent, or tax service; or
+  (e) remove or obscure any copyright, trademark, or proprietary notice.
+
+5. No Warranty
+THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NON-INFRINGEMENT. USE OF NEPTUNE TAX INTELLIGENCE DOES
+NOT CONSTITUTE LEGAL, TAX, OR ACCOUNTING ADVICE.
+
+6. Contact
+For licensing inquiries or written permissions, contact hello@neptunewealth.ai.

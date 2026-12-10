@@ -47,4 +47,4 @@ claude plugin validate ./plugins/neptune-tax --strict
 
 ## License
 
-MIT — see [LICENSE](./LICENSE).
+Copyright © 2026 Neptune Technologies, Inc. (Neptune Wealth). All rights reserved. Licensed solely for use with an authorized Neptune Tax Intelligence account — no copying, modification, or redistribution permitted. See [LICENSE](./LICENSE).
