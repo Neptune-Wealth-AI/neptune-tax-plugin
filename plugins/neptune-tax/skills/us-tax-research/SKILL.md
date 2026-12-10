@@ -15,7 +15,7 @@ Never send client names, SSNs, ITINs, EINs, street addresses, emails, or account
    - Start with `research_tax_question` for multi-issue or strategy questions, or combine `search_primary_tax_law` and `get_statutory_node` for targeted statutory text and citator graphs.
    - When a state is involved, call `query_state_conformity` (start with `irc_section="overall"` for foundational rolling, static, or selective conformity rules, plus the specific IRC section if tracked) and `query_local_taxes` when a city, county, or school district may apply.
    - When Tax Court or appellate precedent matters for a taxpayer's state of residence, call `resolve_golsen_precedent` with `state_code` to check binding circuit precedent.
-   - Use `search` and `fetch` for broad 7-domain lookups across parameters, states, conformity, local schedules, rate series, primary law, and statutory nodes.
+   - Use the universal `search` tool and canonical record-lookup tool for broad 7-domain lookups across parameters, states, conformity, local schedules, rate series, primary law, and statutory nodes.
 
 2. **Quantitative Modeling**
    - Never compute federal brackets, phaseouts, QBI, QSBS, IRMAA, RMDs, PTET, or estate tax by mental math. Call the matching pure-Decimal calculator tool (see `references/tool-catalog.md` for the full tool map).

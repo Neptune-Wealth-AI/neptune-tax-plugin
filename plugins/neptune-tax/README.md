@@ -14,7 +14,7 @@ This plugin pairs Neptune's remote Model Context Protocol (MCP) server with five
 
 ## How to Use It
 
-1. Enable the plugin and connect the bundled **neptune-tax** MCP connector under **Connectors** by signing in through Neptune's OAuth 2.1 flow.
+1. Connect the bundled **neptune-tax** MCP connector under **Connectors** by signing in through Neptune's OAuth 2.1 flow.
 2. Ask any U.S. or international tax research, state conformity, entity structuring, retirement, estate, or citation-verification question in natural language — Claude automatically loads the matching skill.
 3. In Cowork and Claude Code, you can also invoke slash commands directly:
    - `/neptune-tax:tax-memo` — Draft a primary-authority federal and multi-state tax research memorandum.
