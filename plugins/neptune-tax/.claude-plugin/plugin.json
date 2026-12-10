@@ -8,6 +8,7 @@
     "url": "https://www.neptunewealth.ai"
   },
   "homepage": "https://tax.neptunewealth.ai",
+  "privacyPolicyUrl": "https://www.neptunewealth.ai/privacy",
   "repository": "https://github.com/Neptune-Wealth-AI/neptune-tax-plugin",
   "license": "MIT",
   "keywords": [
