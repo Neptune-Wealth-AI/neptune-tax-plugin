@@ -1,7 +1,7 @@
 {
   "name": "neptune-tax",
   "displayName": "Neptune Tax Intelligence",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-PII U.S. federal, 51-state, local, and 45-jurisdiction international tax research, pure-Decimal calculators, and IRS OPR Alert 2026-19 citation verification.",
   "author": {
     "name": "Neptune Wealth",
