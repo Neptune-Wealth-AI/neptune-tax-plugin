@@ -48,7 +48,7 @@ All 49 tools on the Neptune Tax Intelligence MCP server are strictly **read-only
 - `calculate_fiduciary_1041_subchapter_j` — Form 1041 trust and estate DNI, distribution deduction, and compressed brackets
 - `calculate_partnership_subchapter_k` — Subchapter K § 704(b), (c), and (d), § 754, § 743(b), and § 751 hot assets
 - `calculate_corporate_subchapter_c_ma` — Subchapter C tax, § 351, § 382 NOL limits, CAMT, and § 338(h)(10)
-- `calculate_tax_controversy` — FTF and FTP penalties, § 6621 underpayment interest, First-Time Abate, and OIC RCP
+- `calculate_tax_controversy` — Failure-to-File and Failure-to-Pay penalties, § 6621 underpayment interest, First-Time Abate, and OIC RCP
 
 ## International Tax Database — 45 Global Jurisdictions (10 tools)
 
