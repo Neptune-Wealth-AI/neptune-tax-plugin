@@ -5,10 +5,10 @@
   "description": "Zero-PII U.S. federal, 51-state, local, and 45-jurisdiction international tax research, pure-Decimal calculators, and IRS OPR Alert 2026-19 citation verification.",
   "author": {
     "name": "Neptune Wealth",
-    "url": "https://neptunewealth.ai"
+    "url": "https://www.neptunewealth.ai"
   },
   "homepage": "https://tax.neptunewealth.ai",
-  "repository": "https://github.com/neptuneaim/neptune-tax-plugin",
+  "repository": "https://github.com/Neptune-Wealth-AI/neptune-tax-plugin",
   "license": "MIT",
   "keywords": [
     "tax",

@@ -22,13 +22,13 @@ Official Claude plugin and marketplace repository for **Neptune Tax Intelligence
 ### Claude.ai & Cowork (Directory or Marketplace)
 
 1. In Claude, open **Plugins**.
-2. Search for **Neptune Tax Intelligence** in the directory, or choose **Add → Add marketplace** and enter `https://github.com/neptuneaim/neptune-tax-plugin`.
+2. Search for **Neptune Tax Intelligence** in the directory, or choose **Add → Add marketplace** and enter `https://github.com/Neptune-Wealth-AI/neptune-tax-plugin`.
 3. Open the installed plugin, select **Connect** under **Connectors → neptune-tax**, and complete OAuth sign-in with your Neptune account.
 
 ### Claude Code
 
 ```bash
-claude plugin marketplace add neptuneaim/neptune-tax-plugin
+claude plugin marketplace add Neptune-Wealth-AI/neptune-tax-plugin
 claude plugin install neptune-tax@neptune-wealth
 ```
 
