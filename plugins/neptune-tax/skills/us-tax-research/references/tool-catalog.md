@@ -1,6 +1,6 @@
 # Neptune Tax Intelligence — MCP Tool Catalog
 
-All 49 tools on `https://tax.neptunewealth.ai/mcp` are strictly **read-only** and **zero-PII**, partitioned into two permission regions:
+All 49 tools on the Neptune Tax Intelligence MCP server are strictly **read-only** and **zero-PII**, partitioned into two permission regions:
 
 - **U.S. Domestic (`us`)**: scopes `tax:read`, `tax:calculate`, `tax:verify` (39 tools)
 - **International (`intl`)**: scopes `tax:intl:read`, `tax:intl:calculate`, `tax:intl:verify` (10 tools)
