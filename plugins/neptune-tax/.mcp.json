@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "neptune-tax": {
+      "type": "http",
+      "url": "https://tax.neptunewealth.ai/mcp"
+    }
+  }
+}

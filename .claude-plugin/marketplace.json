@@ -1,0 +1,25 @@
+{
+  "name": "neptune-wealth",
+  "owner": {
+    "name": "Neptune Wealth",
+    "url": "https://neptunewealth.ai"
+  },
+  "description": "Official Claude plugins from Neptune Wealth, including Neptune Tax Intelligence for U.S. federal, 51-state, local, and 45-jurisdiction international tax research and deterministic modeling.",
+  "plugins": [
+    {
+      "name": "neptune-tax",
+      "source": "./plugins/neptune-tax",
+      "displayName": "Neptune Tax Intelligence",
+      "description": "Zero-PII U.S. federal, 51-state, local, and 45-jurisdiction international tax research, pure-Decimal calculators, and IRS OPR Alert 2026-19 citation verification.",
+      "category": "finance",
+      "tags": [
+        "tax",
+        "cpa",
+        "wealth-management",
+        "irc",
+        "state-tax",
+        "international-tax"
+      ]
+    }
+  ]
+}
