@@ -5,7 +5,7 @@ description: Research and model non-U.S. and cross-border taxes across 45 global
 
 Use the separate international (`intl`) toolset on the `neptune-tax` MCP connector for non-U.S. and cross-border tax analysis. Keep all inputs zero-PII.
 
-> Note: International tools require international OAuth scopes. If the user's connected Neptune account only has U.S. domestic scopes (`us`), inform them clearly that international database access requires an international plan or scope rather than falling back to unverified memory.
+> Note: International tools require international OAuth scopes. If the user's connected Neptune account only has U.S. domestic scopes (`us`), inform them clearly that international database access requires an international plan or scope rather than falling back to unverified memory. Under `?profile=core`, the 6 International Core tools (`query_intl_tax_parameters`, `compare_intl_jurisdictions`, `query_intl_tax_treaties`, `search_intl_tax_law`, `verify_intl_tax_citations`, `calculate_intl_personal_tax`) are listed with compact schemas while all 10 international tools remain callable via `tools/call`.
 
 ## Workflow
 

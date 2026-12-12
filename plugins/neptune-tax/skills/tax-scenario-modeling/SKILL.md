@@ -7,12 +7,14 @@ Use `neptune-tax` pure-Decimal calculator tools for all tax math. Never estimate
 
 ## Choosing the Right Calculator
 
-- **Baseline Federal/State/Local Projection**: `calculate_federal_state_tax`, plus `run_marginal_rate_range` to map effective marginal rate spikes (phaseouts, NIIT, IRMAA, QBI) and solve for optimal bracket-fill amounts.
-- **Business Owners & Entities**: `compare_entity_and_ptet` (Schedule C vs. S-Corp vs. Partnership vs. C-Corp + PTET + QBI), `calculate_qbi_199a`, `calculate_qsbs_1202`, `calculate_startup_expenses_195`, `calculate_partnership_subchapter_k`, `calculate_corporate_subchapter_c_ma`.
-- **Retirement & Healthcare Planning**: `calculate_ira_and_roth_planning` (Roth conversions, IRA eligibility, 529-to-Roth, § 72(t) SEPP), `calculate_backdoor_roth` (Form 8606 pro-rata rule), `calculate_rmd`, `calculate_irmaa`.
-- **Real Estate & Depreciation**: `calculate_depreciation_and_179`, `calculate_passive_activity_469` (REPS, STR loophole, $25k allowance), `calculate_real_estate_deferral` (§ 1031 and § 1400Z-2 QOZ).
-- **Investments, Equity & Paychecks**: `calculate_equity_and_intl_tax` (ISO/AMT, § 83(b), ESPP), `calculate_lots_charitable_2210` (tax-lot harvesting, § 170 charitable limits, § 2210 safe harbor), `lookup_wash_sale_security_pairs`, `calculate_paystub_projection`.
-- **Estates, Trusts & Controversy**: `calculate_estate_and_7520_trust` (estate tax, DSUE portability, GRAT/CRAT/CRUT/QPRT/CLAT), `calculate_fiduciary_1041_subchapter_j`, `calculate_tax_controversy` (penalties, § 6621 interest, FTA, OIC RCP).
+Prefer the consolidated **Core** calculators listed first in each group (available in both `?profile=core` and `?profile=full` sessions); call the specialist calculators directly when a narrow standalone schema is needed:
+
+- **Baseline Federal/State/Local Projection**: `calculate_federal_state_tax` *(Core)*, plus `run_marginal_rate_range` *(Core)* to map effective marginal rate spikes (phaseouts, NIIT, IRMAA, QBI) and solve for optimal bracket-fill amounts.
+- **Business Owners & Entities**: `compare_entity_and_ptet` *(Core)* (Schedule C vs. S-Corp vs. Partnership vs. C-Corp + PTET + QBI), plus specialists `calculate_qbi_199a`, `calculate_qsbs_1202`, `calculate_startup_expenses_195`, `calculate_partnership_subchapter_k`, `calculate_corporate_subchapter_c_ma`.
+- **Retirement & Healthcare Planning**: `calculate_ira_and_roth_planning` *(Core)* (Roth conversions, IRA eligibility, 529-to-Roth, § 72(t) SEPP), plus specialists `calculate_backdoor_roth` (Form 8606 pro-rata rule), `calculate_rmd`, `calculate_irmaa`.
+- **Real Estate & Depreciation**: `calculate_depreciation_and_179` *(Core)*, `calculate_passive_activity_469` *(Core)* (REPS, STR loophole, $25k allowance), plus specialist `calculate_real_estate_deferral` (§ 1031 and § 1400Z-2 QOZ).
+- **Investments, Equity & Paychecks**: `calculate_equity_and_intl_tax` *(Core)* (ISO/AMT, § 83(b), ESPP), `calculate_lots_charitable_2210` *(Core)* (tax-lot harvesting, § 170 charitable limits, § 2210 safe harbor), plus specialists `lookup_wash_sale_security_pairs`, `calculate_paystub_projection`.
+- **Estates, Trusts & Controversy**: `calculate_estate_and_7520_trust` *(Core)* (estate tax, DSUE portability, GRAT/CRAT/CRUT/QPRT/CLAT), `calculate_tax_controversy` *(Core)* (penalties, § 6621 interest, FTA, OIC RCP), plus specialist `calculate_fiduciary_1041_subchapter_j`.
 
 ## Modeling Standards
 

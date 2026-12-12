@@ -22,6 +22,10 @@ This plugin pairs Neptune's remote Model Context Protocol (MCP) server with five
    - `/neptune-tax:compare-states` — Compare tax rates, PTET elections, conformity, local taxes, and estate/inheritance rules across states.
    - `/neptune-tax:entity-compare` — Compare Schedule C, S-Corp, Partnership, and C-Corp outcomes with state PTET and QBI.
 
+## Tool Profiles (`?profile=core` vs `?profile=full`)
+
+For Claude Desktop, Cursor, or low-context sessions, connect with `https://tax.neptunewealth.ai/mcp?profile=core` (or send header `X-Neptune-Tool-Profile: core`). The `core` profile returns 18 U.S. / 6 International (24 Global) non-overlapping core tools with compact schemas (>50% smaller `tools/list` payload), while `tools/call` continues to allow invoking all 49 tools permitted by your region scopes. Omit `?profile=` or pass `?profile=full` to list all 49 specialist tools.
+
 ## Data & Privacy
 
 This plugin sends only the tax parameters, statutory queries, anonymized fact patterns, and citation text you ask Claude to evaluate to Neptune's remote MCP server over encrypted TLS using your OAuth 2.1 session. All 49 MCP tools are strictly read-only and zero-PII: do not include client names, Social Security Numbers, Employer Identification Numbers, street addresses, or account numbers in prompts. The plugin runs no local binaries, does not read local files unless you ask Claude to inspect a draft document, and stores no data locally.
