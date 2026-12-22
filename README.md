@@ -26,16 +26,7 @@ Neptune's MCP server supports two discovery profiles via query parameter (`?prof
 - **Schema Compaction (`?compact=true|false`)**: Enabled automatically for `profile=core` (override with `?compact=false`) and optional for `profile=full` (`?profile=full&compact=true`).
 - **Progressive Disclosure**: Even when connected with `?profile=core`, `tools/call` still permits invoking any of the 49 tools allowed by your account's region entitlements (`us` / `intl`). Responses include `X-Neptune-Tool-Profile` and `X-Neptune-Tool-Count` headers.
 
-```json
-{
-  "mcpServers": {
-    "neptune-tax": {
-      "type": "http",
-      "url": "https://tax.neptunewealth.ai/mcp?profile=core"
-    }
-  }
-}
-```
+To enable the compact profile, append the `?profile=core` query parameter to your existing `neptune-tax` MCP endpoint URL or pass the `X-Neptune-Tool-Profile: core` HTTP header.
 
 See [`plugins/neptune-tax/skills/us-tax-research/references/tool-catalog.md`](./plugins/neptune-tax/skills/us-tax-research/references/tool-catalog.md) for the complete 49-tool catalog and canonical routing guide.
 

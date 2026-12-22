@@ -10,7 +10,7 @@
       "name": "neptune-tax",
       "source": "./plugins/neptune-tax",
       "displayName": "Neptune Tax Intelligence",
-      "description": "Zero-PII U.S. federal, 51-state, local, and 45-jurisdiction international tax research, pure-Decimal calculators, and IRS OPR Alert 2026-19 citation verification.",
+      "description": "Research U.S. and global tax law, compare states and entities, model tax scenarios, and verify citations.",
       "category": "finance",
       "tags": [
         "tax",
@@ -18,7 +18,12 @@
         "wealth-management",
         "irc",
         "state-tax",
-        "international-tax"
+        "international-tax",
+        "uk-tax",
+        "european-tax",
+        "global-tax",
+        "cross-border",
+        "hmrc"
       ]
     }
   ]

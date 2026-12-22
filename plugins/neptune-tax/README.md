@@ -1,6 +1,6 @@
 # Neptune Tax Intelligence
 
-Neptune Tax Intelligence gives Claude direct access to deterministic U.S. federal, 51-state, local, and 45-jurisdiction international tax research, pure-Decimal calculators, and IRS OPR Alert 2026-19 citation verification for CPAs, tax attorneys, and wealth advisors.
+Research U.S. and global tax law, compare states and entities, model tax scenarios, and verify citations before sending client memos. Neptune Tax Intelligence connects Claude to primary-source U.S. federal, 51-state, local, and 45-jurisdiction international tax research, exact tax calculators, and citation verification for CPAs, tax attorneys, and wealth advisors.
 
 ## What It Does
 
@@ -24,7 +24,7 @@ This plugin pairs Neptune's remote Model Context Protocol (MCP) server with five
 
 ## Tool Profiles (`?profile=core` vs `?profile=full`)
 
-For Claude Desktop, Cursor, or low-context sessions, connect with `https://tax.neptunewealth.ai/mcp?profile=core` (or send header `X-Neptune-Tool-Profile: core`). The `core` profile returns 18 U.S. / 6 International (24 Global) non-overlapping core tools with compact schemas (>50% smaller `tools/list` payload), while `tools/call` continues to allow invoking all 49 tools permitted by your region scopes. Omit `?profile=` or pass `?profile=full` to list all 49 specialist tools.
+For Claude Desktop, Cursor, or low-context sessions, append the `?profile=core` query parameter to the existing `neptune-tax` MCP endpoint URL (or send header `X-Neptune-Tool-Profile: core`). The `core` profile returns 18 U.S. / 6 International (24 Global) non-overlapping core tools with compact schemas (>50% smaller `tools/list` payload), while `tools/call` continues to allow invoking all 49 tools permitted by your region scopes. Omit `?profile=` or pass `?profile=full` to list all 49 specialist tools.
 
 ## Data & Privacy
 
