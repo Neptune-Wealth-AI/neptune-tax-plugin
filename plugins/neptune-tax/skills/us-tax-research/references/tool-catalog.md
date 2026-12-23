@@ -5,17 +5,16 @@ All 49 tools on the Neptune Tax Intelligence MCP server are strictly **read-only
 - **U.S. Domestic (`us`)**: U.S. read, calculate, and verify scopes (39 tools; **18 Core** + 21 Specialist)
 - **International (`intl`)**: International read, calculate, and verify scopes (10 tools; **6 Core** + 4 Specialist)
 
-## Tool Profiles (`?profile=core` vs `?profile=full`)
+## Tool Profiles
 
-Select the discovery profile via query parameter (`?profile=core|full`) or HTTP header (`X-Neptune-Tool-Profile: core|full`; query parameter takes precedence, and invalid values fail closed with HTTP 400):
+The Neptune MCP server supports two discovery profiles:
 
-| Profile | U.S. (`us`) | Intl (`intl`) | Global (`us+intl`) | Schema Compaction | Best For |
+| Profile | U.S. (`us`) | Intl (`intl`) | Global (`us` and `intl`) | Schema Compaction | Best For |
 | --- | --- | --- | --- | --- | --- |
-| **`core`** | **18 tools** | **6 tools** | **24 tools** | On by default (`?compact=false` to disable) | Claude Desktop, Cursor, low-context sessions (>50% smaller `tools/list` payload) |
-| **`full`** *(default)* | **39 tools** | **10 tools** | **49 tools** | Off by default (`?compact=true` to enable) | Specialist workflows needing every niche schema upfront |
+| **`core`** | **18 tools** | **6 tools** | **24 tools** | Enabled by default | Low-context sessions needing a curated non-overlapping toolset |
+| **`full`** *(default)* | **39 tools** | **10 tools** | **49 tools** | Optional | Specialist workflows needing every niche schema upfront |
 
-- **Progressive Disclosure & Backward Compatibility**: Even when connected with `?profile=core`, `tools/call` ALWAYS permits invoking any of the 49 tools allowed by the caller's region entitlements (`us` / `intl`).
-- **Observability Headers**: Responses return `X-Neptune-Tool-Profile` and (on `tools/list`) `X-Neptune-Tool-Count`.
+Even under the **`core`** profile, all 49 tools permitted by the caller's region entitlements (`us` or `intl`) remain directly callable.
 
 ## U.S. Domestic Research, Law & Screening (17 tools — 7 Core)
 
@@ -31,7 +30,7 @@ Select the discovery profile via query parameter (`?profile=core|full`) or HTTP 
 - `query_historical_and_statute_diff` — Query historical tax parameters and compare statutory versions across years
 - `get_tax_methodology` — Inspect engine version, tax-table fingerprint, provenance, and freshness
 - `search` — Universal 7-domain BM25F tax data search
-- `fetch` — Retrieve canonical tax records by ID prefix (parameter, state, conformity, local, rate, law, node, or fiduciary nexus)
+- Canonical record lookup — Retrieve canonical tax records by ID prefix (parameter, state, conformity, local, rate, law, node, or fiduciary nexus)
 - `screen_tax_jurisdictions` — Screen all 51 U.S. jurisdictions by quantitative rate, PTET, death-tax, and conformity criteria
 - `query_salt_matrix_and_multistate` — Extended 51-state SALT matrix (apportionment, combined reporting, SaaS, throwback, gross receipts, multistate credits)
 - `query_state_fiduciary_trust_nexus` — 51-jurisdiction state fiduciary trust income tax nexus matrix
@@ -77,32 +76,32 @@ Select the discovery profile via query parameter (`?profile=core|full`) or HTTP 
 
 ## Canonical Tool Routing Guide (25 Specialist Tools)
 
-When running under `?profile=core`, start with the canonical Core entry point below; invoke the specialist tool directly via `tools/call` (or connect with `?profile=full`) when you need its dedicated niche schema:
+When running under the compact **`core`** profile, start with the canonical Core entry point below and invoke the specialist tool directly when you need its dedicated niche schema:
 
 | Specialist Tool | Region | Preferred Canonical Entry Point | When to Use Directly |
 | --- | --- | --- | --- |
-| `search` | `us` | `research_tax_question` | Raw 7-domain BM25F keyword search returning canonical record IDs for `fetch`. |
-| `fetch` | `us` | `get_statutory_node` | Hydrate a specific canonical record ID returned by `search` (e.g., `param:2026:salt`). |
-| `get_tax_methodology` | `us` | `query_tax_parameters` | Audit engine version, SHA-256 tax-table fingerprints, corpus counts, or `.gov` freshness. |
+| `search` | `us` | `research_tax_question` | Raw 7-domain BM25F keyword search returning canonical record IDs for record lookup. |
+| Canonical record lookup | `us` | `get_statutory_node` | Hydrate a specific canonical record ID returned by `search`. |
+| `get_tax_methodology` | `us` | `query_tax_parameters` | Audit engine version, SHA-256 tax-table fingerprints, corpus counts, or official government source freshness. |
 | `screen_tax_jurisdictions` | `us` | `compare_state_taxes` | Filter all 51 states by quantitative rate, PTET, death-tax, or conformity thresholds. |
 | `resolve_golsen_precedent` | `us` | `research_tax_question` | Resolve binding federal appellate circuit precedent under the Golsen rule by `state_code`. |
 | `query_historical_and_statute_diff` | `us` | `query_tax_parameters` | Pre-2024 historical tax schedules or year-over-year statutory version diffs. |
 | `query_salt_matrix_and_multistate` | `us` | `query_state_conformity` | 51-state SALT apportionment, combined reporting, SaaS, throwback, and multistate credits. |
 | `query_tax_treaties` | `us` | `research_tax_question` | U.S. bilateral income, estate, and totalization treaty articles and withholding caps. |
-| `lookup_wash_sale_security_pairs` | `us` | `calculate_lots_charitable_2210` | Check IRC § 1091 substantially identical or same-index ETF/fund pairs before TLH. |
+| `lookup_wash_sale_security_pairs` | `us` | `calculate_lots_charitable_2210` | Check IRC § 1091 substantially identical or same-index ETF and fund pairs before tax-loss harvesting. |
 | `query_state_fiduciary_trust_nexus` | `us` | `query_state_conformity` | Evaluate 51-state nongrantor trust situs and fiduciary income tax nexus exposure. |
-| `calculate_qbi_199a` | `us` | `compare_entity_and_ptet` | Standalone IRC § 199A QBI deduction, W-2/UBIA wage caps, and SSTB phaseouts. |
+| `calculate_qbi_199a` | `us` | `compare_entity_and_ptet` | Standalone IRC § 199A QBI deduction, W-2 and UBIA wage caps, and SSTB phaseouts. |
 | `calculate_qsbs_1202` | `us` | `research_tax_question` | Standalone IRC § 1202 QSBS exclusion modeling including post-OBBBA issuance tiers. |
 | `calculate_backdoor_roth` | `us` | `calculate_ira_and_roth_planning` | Quick Form 8606 pro-rata tax calculation on a Backdoor Roth conversion. |
 | `calculate_rmd` | `us` | `calculate_ira_and_roth_planning` | Standalone SECURE 2.0 Required Minimum Distribution and QCD limit calculations. |
 | `calculate_irmaa` | `us` | `run_marginal_rate_range` | Standalone CMS Medicare Part B & D IRMAA tier and cliff surcharge lookups. |
-| `calculate_real_estate_deferral` | `us` | `calculate_passive_activity_469` | IRC § 1031 like-kind exchange boot/basis or § 1400Z-2 Opportunity Zone deferral. |
-| `calculate_partnership_subchapter_k` | `us` | `compare_entity_and_ptet` | Subchapter K § 704(b)/(c)/(d) basis, § 754/§ 743(b) step-ups, and § 751 hot assets. |
-| `calculate_fiduciary_1041_subchapter_j` | `us` | `calculate_estate_and_7520_trust` | Form 1041 trust/estate DNI, distribution deduction, and compressed fiduciary brackets. |
+| `calculate_real_estate_deferral` | `us` | `calculate_passive_activity_469` | IRC § 1031 like-kind exchange boot and basis or § 1400Z-2 Opportunity Zone deferral. |
+| `calculate_partnership_subchapter_k` | `us` | `compare_entity_and_ptet` | Subchapter K § 704(b), (c), and (d) basis, § 754 and § 743(b) step-ups, and § 751 hot assets. |
+| `calculate_fiduciary_1041_subchapter_j` | `us` | `calculate_estate_and_7520_trust` | Form 1041 trust and estate DNI, distribution deduction, and compressed fiduciary brackets. |
 | `calculate_corporate_subchapter_c_ma` | `us` | `compare_entity_and_ptet` | Subchapter C tax, § 351 transfers, § 382 NOL limits, CAMT, and § 338(h)(10). |
-| `calculate_startup_expenses_195` | `us` | `calculate_depreciation_and_179` | IRC § 195 startup and §§ 248/709 organizational expense deduction and amortization. |
+| `calculate_startup_expenses_195` | `us` | `calculate_depreciation_and_179` | IRC § 195 startup and §§ 248 and 709 organizational expense deduction and amortization. |
 | `calculate_paystub_projection` | `us` | `calculate_federal_state_tax` | Annualize YTD paystubs, W-2 withholding adequacy, and Form W-4 adjustments. |
-| `screen_intl_jurisdictions` | `intl` | `compare_intl_jurisdictions` | Filter all 45 global jurisdictions by PIT/CGT/CIT/VAT rates, wealth tax, or EU criteria. |
-| `query_eu_directives` | `intl` | `search_intl_tax_law` | EU Tax Directives (ATAD, PSD, IRD, DAC6/7/8, Pillar Two) and transposition status. |
-| `get_intl_statutory_node` | `intl` | `search_intl_tax_law` | Fetch a verbatim foreign statutory node, child subsections, and citator graph by key. |
-| `calculate_intl_cross_border` | `intl` | `calculate_intl_personal_tax` | Cross-border WHT, relocation comparison, foreign estate/wealth, CIT/VAT, and UK deep-dive. |
+| `screen_intl_jurisdictions` | `intl` | `compare_intl_jurisdictions` | Filter all 45 global jurisdictions by PIT, CGT, CIT, and VAT rates, wealth tax, or EU criteria. |
+| `query_eu_directives` | `intl` | `search_intl_tax_law` | EU Tax Directives (ATAD, PSD, IRD, DAC6, DAC7, DAC8, Pillar Two) and transposition status. |
+| `get_intl_statutory_node` | `intl` | `search_intl_tax_law` | Retrieve a verbatim foreign statutory node, child subsections, and citator graph by key. |
+| `calculate_intl_cross_border` | `intl` | `calculate_intl_personal_tax` | Cross-border WHT, relocation comparison, foreign estate and wealth, CIT and VAT, and UK deep-dive. |

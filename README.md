@@ -28,7 +28,7 @@ Neptune's MCP server supports two discovery profiles via query parameter (`?prof
 
 To enable the compact profile, append the `?profile=core` query parameter to your existing `neptune-tax` MCP endpoint URL or pass the `X-Neptune-Tool-Profile: core` HTTP header.
 
-See [`plugins/neptune-tax/skills/us-tax-research/references/tool-catalog.md`](./plugins/neptune-tax/skills/us-tax-research/references/tool-catalog.md) for the complete 49-tool catalog and canonical routing guide.
+See the bundled tool catalog reference under `plugins/neptune-tax/skills/us-tax-research/references/` for the complete 49-tool catalog and canonical routing guide.
 
 ## Installation
 

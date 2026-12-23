@@ -7,7 +7,7 @@ Use `neptune-tax` pure-Decimal calculator tools for all tax math. Never estimate
 
 ## Choosing the Right Calculator
 
-Prefer the consolidated **Core** calculators listed first in each group (available in both `?profile=core` and `?profile=full` sessions); call the specialist calculators directly when a narrow standalone schema is needed:
+Prefer the consolidated **Core** calculators listed first in each group (available in both core and full profile sessions); call the specialist calculators directly when a narrow standalone schema is needed:
 
 - **Baseline Federal/State/Local Projection**: `calculate_federal_state_tax` *(Core)*, plus `run_marginal_rate_range` *(Core)* to map effective marginal rate spikes (phaseouts, NIIT, IRMAA, QBI) and solve for optimal bracket-fill amounts.
 - **Business Owners & Entities**: `compare_entity_and_ptet` *(Core)* (Schedule C vs. S-Corp vs. Partnership vs. C-Corp + PTET + QBI), plus specialists `calculate_qbi_199a`, `calculate_qsbs_1202`, `calculate_startup_expenses_195`, `calculate_partnership_subchapter_k`, `calculate_corporate_subchapter_c_ma`.

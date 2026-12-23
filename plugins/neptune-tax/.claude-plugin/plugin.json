@@ -1,8 +1,8 @@
 {
   "name": "neptune-tax",
   "displayName": "Neptune Tax Intelligence",
-  "version": "1.0.5",
-  "description": "Research U.S. and global tax law, compare states and entities, model tax scenarios, and verify citations.",
+  "version": "1.0.6",
+  "description": "Research U.S., UK, and global tax law, compare states and entities, model tax scenarios, and verify citations.",
   "author": {
     "name": "Neptune Wealth",
     "url": "https://www.neptunewealth.ai"

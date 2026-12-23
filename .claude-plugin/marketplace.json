@@ -10,7 +10,7 @@
       "name": "neptune-tax",
       "source": "./plugins/neptune-tax",
       "displayName": "Neptune Tax Intelligence",
-      "description": "Research U.S. and global tax law, compare states and entities, model tax scenarios, and verify citations.",
+      "description": "Research U.S., UK, and global tax law, compare states and entities, model tax scenarios, and verify citations.",
       "category": "finance",
       "tags": [
         "tax",
