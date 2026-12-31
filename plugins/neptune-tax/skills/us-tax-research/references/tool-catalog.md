@@ -5,6 +5,10 @@ All 52 tools on the Neptune Tax Intelligence MCP server are strictly **read-only
 - **U.S. Domestic (`us`)**: U.S. read, calculate, and verify scopes (42 tools; **18 Core** + 24 Specialist)
 - **International (`intl`)**: International read, calculate, and verify scopes (10 tools; **6 Core** + 4 Specialist)
 
+## Named portfolio access
+
+The counts below describe the base catalog. Both profiles can additionally list `compare_portfolio_tax_scenarios` for US access and `compare_intl_portfolio_tax_scenarios` for International access. Each requires a named Portfolio Tax Optimization grant and the relevant calculator scope. Enrolled firms also restrict the existing `tax_lots` mode to assigned US professionals.
+
 ## Tool Profiles
 
 The Neptune MCP server supports two discovery profiles:

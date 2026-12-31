@@ -5,6 +5,14 @@ description: Run deterministic pure-Decimal U.S. tax calculations and side-by-si
 
 Use `neptune-tax` pure-Decimal calculator tools for all tax math. Never estimate brackets, phaseouts, AMT, IRMAA cliffs, or PTET savings by hand. Keep all inputs zero-PII.
 
+## Portfolio Tax Optimization
+
+When available, use `compare_portfolio_tax_scenarios` for U.S. individual share sales. Use the taxpayer’s jurisdiction. Ask for signed year-to-date short and long results, separate loss carryovers, income excluding the modeled gains, anonymous taxable lots and surviving replacement purchases including spouse, IRA and dividend reinvestment activity. Use adjusted totals in USD. Set `history_complete=false` when coverage is incomplete.
+
+Recent open lots automatically contribute retained shares. Link duplicate purchase records with `lot_id`. Supply known `disposition_order` values for the same security and `purchase_order` for same-day purchases, especially across taxable and retirement accounts. Resolve order warnings before giving an estimate. Confirm unused federal deductions and any Pennsylvania-specific basis and realized totals.
+
+Compare no trade, harvesting, cash and gain targets. Review the best single-lot alternative alongside the ranked, FIFO and HIFO scenarios. The search does not cover every possible basket. Identify deferred versus permanent loss, target misses and the open purchase window. Treat same-index funds as review items. Follow `next_detail_offset` with the complete unchanged inputs. Never present gross loss as tax saved or submit orders. A missing comparison tool requires a regional seat and a named Portfolio Tax Optimization grant.
+
 ## Choosing the Right Calculator
 
 Prefer the consolidated **Core** calculators listed first in each group (available in both core and full profile sessions); call the specialist calculators directly when a narrow standalone schema is needed:
