@@ -4,7 +4,7 @@ Official Claude plugin and marketplace repository for **Neptune Tax Intelligence
 
 ## What Is Included
 
-- **Remote MCP Connector (`neptune-tax`)**: Connects over HTTPS + OAuth 2.1 (PKCE + Dynamic Client Registration) to 49 read-only, deterministic tax research and pure-Decimal calculator tools across U.S. domestic (`us`) and 45-jurisdiction international (`intl`) tax databases. Supports `?profile=core` (curated 18 U.S. / 24 Global Core tools with compact schemas, >50% smaller `tools/list` payload) and `?profile=full` (default, all 49 specialist tools).
+- **Remote MCP Connector (`neptune-tax`)**: Connects over HTTPS + OAuth 2.1 (PKCE + Dynamic Client Registration) to 52 read-only, deterministic tax research and pure-Decimal calculator tools across U.S. domestic (`us`) and 45-jurisdiction international (`intl`) tax databases. Supports `?profile=core` (curated 18 U.S. / 24 Global Core tools with compact schemas, >50% smaller `tools/list` payload) and `?profile=full` (default, all 52 tools).
 - **Skills**:
   - `us-tax-research` — Primary-authority federal, state, and local tax research with state conformity and citation verification.
   - `state-conformity-and-salt` — 51-jurisdiction IRC & OBBBA (P.L. 119-21) conformity, local tax schedules, SALT nexus, and Golsen appellate precedent.
@@ -22,13 +22,13 @@ Official Claude plugin and marketplace repository for **Neptune Tax Intelligence
 Neptune's MCP server supports two discovery profiles via query parameter (`?profile=core` / `?profile=full`) or HTTP header (`X-Neptune-Tool-Profile: core|full`, where the query parameter takes precedence):
 
 - **`?profile=core` (Recommended for Claude Desktop, Cursor & low-context sessions)**: Exposes a curated, non-overlapping **18 U.S. / 6 International (24 Global)** Core toolset with compact JSON Schema descriptions — cutting `tools/list` context-window bytes by **>50%** (54.7% U.S., 67.7% Intl, 57.2% Global) while keeping all validation rules intact.
-- **`?profile=full` (Default)**: Exposes all **49 specialist tools** (39 U.S. + 10 International) with full descriptions for zero breaking change.
+- **`?profile=full` (Default)**: Exposes all **52 tools** (42 U.S. + 10 International) with full descriptions for zero breaking change.
 - **Schema Compaction (`?compact=true|false`)**: Enabled automatically for `profile=core` (override with `?compact=false`) and optional for `profile=full` (`?profile=full&compact=true`).
-- **Progressive Disclosure**: Even when connected with `?profile=core`, `tools/call` still permits invoking any of the 49 tools allowed by your account's region entitlements (`us` / `intl`). Responses include `X-Neptune-Tool-Profile` and `X-Neptune-Tool-Count` headers.
+- **Progressive Disclosure**: Even when connected with `?profile=core`, `tools/call` still permits invoking any of the 52 tools allowed by your account's region entitlements (`us` / `intl`). Responses include `X-Neptune-Tool-Profile` and `X-Neptune-Tool-Count` headers.
 
 To enable the compact profile, append the `?profile=core` query parameter to your existing `neptune-tax` MCP endpoint URL or pass the `X-Neptune-Tool-Profile: core` HTTP header.
 
-See the bundled tool catalog reference under `plugins/neptune-tax/skills/us-tax-research/references/` for the complete 49-tool catalog and canonical routing guide.
+See the bundled tool catalog reference under `plugins/neptune-tax/skills/us-tax-research/references/` for the complete 52-tool catalog and canonical routing guide.
 
 ## Installation
 

@@ -24,11 +24,11 @@ This plugin pairs Neptune's remote Model Context Protocol (MCP) server with five
 
 ## Tool Profiles
 
-Neptune supports a compact **core** profile (18 U.S. and 6 International non-overlapping core tools with compact schemas for smaller context footprints) as well as the default **full** profile listing all 49 specialist tools. All 49 tools permitted by your account's region scopes remain callable under either profile.
+Neptune supports a compact **core** profile (18 U.S. and 6 International non-overlapping core tools with compact schemas for smaller context footprints) as well as the default **full** profile listing all 52 tools. All 52 tools permitted by your account's region scopes remain callable under either profile.
 
 ## Data & Privacy
 
-This plugin sends only the tax parameters, statutory queries, anonymized fact patterns, and citation text you ask Claude to evaluate to Neptune's remote MCP server over encrypted TLS using your OAuth 2.1 session. All 49 MCP tools are strictly read-only and zero-PII: do not include client names, Social Security Numbers, Employer Identification Numbers, street addresses, or account numbers in prompts. The plugin runs no local binaries, does not read local files unless you ask Claude to inspect a draft document, and stores no data locally.
+This plugin sends only the tax parameters, statutory queries, anonymized fact patterns, and citation text you ask Claude to evaluate to Neptune's remote MCP server over encrypted TLS using your OAuth 2.1 session. All 52 MCP tools are strictly read-only and zero-PII: do not include client names, Social Security Numbers, Employer Identification Numbers, street addresses, or account numbers in prompts. The plugin runs no local binaries, does not read local files unless you ask Claude to inspect a draft document, and stores no data locally.
 
 ## License
 
